@@ -1,0 +1,17 @@
+{
+  "tags": [
+    "grwm",
+    "daily_vlog",
+    "clean_with_me",
+    "cozy_life",
+    "routines",
+    "study_with_me",
+    "aesthetic",
+    "makeup_tutorial",
+    "cook",
+    "beauty"
+  ],
+  "assignment_rule": "Recent content includes topic; no minimum percentage; bio-only insufficient; multiple tags allowed; creator counted once.",
+  "universal_avg_views_recent_10_minimum": 8000,
+  "tag_specific_thresholds": {}
+}

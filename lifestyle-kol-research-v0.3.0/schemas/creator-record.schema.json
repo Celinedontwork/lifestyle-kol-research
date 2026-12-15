@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Creator record",
+  "type": "object",
+  "required": [
+    "platform",
+    "qualification_status"
+  ],
+  "properties": {
+    "platform": {
+      "enum": [
+        "youtube",
+        "tiktok",
+        "instagram"
+      ]
+    },
+    "creator_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "channel_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "account": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "masked_nickname": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "profile_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "followers": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "engagement_rate_ratio": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "avg_views_recent_10": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "avg_views_shorts": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "avg_views_normal": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "has_email_signal": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "email_address": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "recent_content_dates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "content_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tier": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "qualification_status": {
+      "enum": [
+        "Qualified",
+        "Needs Review",
+        "Rejected"
+      ]
+    },
+    "data_updated_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw_nox": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  }
+}

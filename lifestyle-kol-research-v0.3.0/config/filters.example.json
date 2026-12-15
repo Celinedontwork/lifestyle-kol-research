@@ -1,0 +1,22 @@
+{
+  "platforms": [
+    "youtube",
+    "tiktok",
+    "instagram"
+  ],
+  "minimum_followers": 10000,
+  "minimum_avg_views_recent_10": 8000,
+  "activity_window_days": 90,
+  "tiers": {
+    "tier1_min": 1000000,
+    "tier2_min": 100000,
+    "tier3_min": 10000
+  },
+  "target_count_is_combined": true,
+  "do_not_relax_thresholds": true,
+  "profile_lookup_only_for": [
+    "Qualified"
+  ],
+  "content_lookup_only_when_activity_unclear": true,
+  "email_requires_separate_approval": true
+}

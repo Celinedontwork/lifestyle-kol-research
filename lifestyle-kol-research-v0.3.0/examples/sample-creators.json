@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "run": {
+    "run_at": "2026-12-14T09:00:00+08:00",
+    "platforms": [
+      "youtube",
+      "tiktok",
+      "instagram"
+    ],
+    "credit_approval": {
+      "approved": false,
+      "approved_max_credits": 0,
+      "email_phase_approved": false
+    }
+  },
+  "creators": [
+    {
+      "platform": "youtube",
+      "creator_id": "placeholder",
+      "account": "Example only",
+      "followers": 125000,
+      "engagement_rate_ratio": 0.034,
+      "avg_views_recent_10": 12500,
+      "has_email_signal": true,
+      "email_address": null,
+      "recent_content_dates": [
+        "2026-12-01"
+      ],
+      "content_tags": [
+        "beauty",
+        "daily_vlog"
+      ],
+      "tier": "Tier 2",
+      "qualification_status": "Qualified",
+      "notes": "Illustrative placeholder, not a real creator."
+    }
+  ]
+}

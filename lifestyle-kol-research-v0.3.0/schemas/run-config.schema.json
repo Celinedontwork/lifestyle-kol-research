@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "required": [
+    "target_count",
+    "platforms"
+  ],
+  "properties": {
+    "target_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "youtube",
+          "tiktok",
+          "instagram"
+        ]
+      }
+    },
+    "tiers": {
+      "type": "array"
+    },
+    "content_tags": {
+      "type": "array"
+    }
+  }
+}

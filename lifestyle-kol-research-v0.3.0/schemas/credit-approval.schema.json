@@ -1,0 +1,30 @@
+{
+  "type": "object",
+  "required": [
+    "approved",
+    "scope",
+    "approved_max_credits"
+  ],
+  "properties": {
+    "approved": {
+      "type": "boolean"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "approved_max_credits": {
+      "type": "number",
+      "minimum": 0
+    },
+    "actual_credits_reported": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "email_phase_approved": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

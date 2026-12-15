@@ -1,0 +1,14 @@
+{
+  "provider": "noxinfluencer",
+  "connection_mode": "agent_managed_mcp",
+  "endpoint": "",
+  "transport": "",
+  "credential_reference": "Use the agent secure credential store; do not put secrets here.",
+  "default_allowlist": [
+    "quota",
+    "list_tool_pricing",
+    "creator_search"
+  ],
+  "profile_content_enabled_as_needed": true,
+  "contacts_enabled_only_after_separate_approval": true
+}

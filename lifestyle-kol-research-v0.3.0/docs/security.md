@@ -1,0 +1,2 @@
+# Security
+Prefer individual authorization. Team-managed account is optional only with explicit organizational permission, named operators, budget limits and audit logs. Never embed passwords, API keys, cookies, tokens or auth codes in Skill, ZIP, config, examples or exported JSON. Use agent secure credential storage. Do not log secrets. Keep a minimal read-oriented allowlist; contacts require separate approval; CRM/campaign/write/delete remain disabled. Never assume credentials/connections transfer between agents.
